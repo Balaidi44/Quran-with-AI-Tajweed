@@ -1,0 +1,7 @@
+{
+  "name": "Quran Recitation & Tajweed",
+  "description": "Quran recitation app with audio playback, interactive Tajweed rules and guidance, verse translations, and bookmarking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
